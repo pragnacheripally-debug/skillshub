@@ -1,0 +1,51 @@
+.onboarding-page {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+  background-color: var(--background);
+}
+
+.onboarding-card {
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.onboarding-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.onboarding-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.onboarding-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: left;
+}
+
+.onboarding-submit-btn {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+}
+
+/* Make inputs look good if they don't already */
+.onboarding-form .input-container {
+  margin-bottom: 1rem;
+}
